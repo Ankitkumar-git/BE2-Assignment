@@ -1,0 +1,15 @@
+{
+  "name": "be2_assignment",
+  "version": "1.0.0",
+  "description": "Car CRUD assignment using Mongoose",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mongoose": "^9.13.6"
+  }
+}
